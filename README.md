@@ -8,8 +8,6 @@ Una web personal para presentar la música, la historia y los proyectos de **Hos
 ![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=1572B6)
 ![Diseño adaptable](https://img.shields.io/badge/Diseño-adaptable-000000?style=for-the-badge&logo=googlechrome&logoColor=white)
 
-![Portada de HossJumbo](inicio.jpg)
-
 ---
 
 ## ✨ Sobre la web
