@@ -28,7 +28,7 @@ jobs:
       - name: Preparar archivos del sitio
         uses: actions/upload-pages-artifact@v3
         with:
-          path: hossjumbo-web
+          path: .
       - name: Publicar sitio
         id: deployment
         uses: actions/deploy-pages@v4
