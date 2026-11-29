@@ -2,8 +2,6 @@
 
 # 🎧 HossJumbo
 
-### Música hecha con pasión y amor
-
 Una web personal para presentar la música, la historia y los proyectos de **HossJumbo**.
 
 ![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=E34F26)
