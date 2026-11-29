@@ -1,3 +1,5 @@
+<div align="center">
+
 # 🎧 HossJumbo
 
 ### Música hecha con pasión y amor
@@ -7,6 +9,10 @@ Una web personal para presentar la música, la historia y los proyectos de **Hos
 ![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=E34F26)
 ![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=1572B6)
 ![Diseño adaptable](https://img.shields.io/badge/Diseño-adaptable-000000?style=for-the-badge&logo=googlechrome&logoColor=white)
+
+![Portada de HossJumbo](inicio.jpg)
+
+</div>
 
 ---
 
@@ -59,6 +65,20 @@ hossjumbo-web/
 ├── biografia.jpg                   # Retrato de la biografía
 └── otro-canal.jpg                  # Imagen del canal adicional
 ```
+
+## 🚀 Cómo verla
+
+1. Descarga o clona el proyecto.
+2. Abre `index.html` en un navegador.
+3. Para una vista local más cómoda mientras editas, abre la carpeta con Visual Studio Code y usa una extensión de servidor local, como **Live Server**.
+
+## ✉️ Antes de publicar
+
+En `contacto.html`, el formulario todavía contiene la dirección de ejemplo `tucorreo@ejemplo.com` en su atributo `action`. Sustitúyela por la dirección que quieras usar con FormSubmit para que los mensajes lleguen a su destino.
+
+---
+
+<div align="center">
 
 **HossJumbo · Música hecha con pasión y amor**
 
